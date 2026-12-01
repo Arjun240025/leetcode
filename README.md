@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/Arjun240025/leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Arjun240025/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Arjun240025/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Arjun240025/leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Arjun240025/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Arjun240025/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arjun240025/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -47,6 +48,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Arjun240025/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Arjun240025/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arjun240025/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
@@ -56,6 +58,7 @@
 | [0015-3sum](https://github.com/Arjun240025/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Arjun240025/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Arjun240025/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/Arjun240025/leetcode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Arjun240025/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Arjun240025/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Arjun240025/leetcode/tree/master/0202-happy-number) |
@@ -88,6 +91,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Arjun240025/leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/Arjun240025/leetcode/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -146,4 +150,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Arjun240025/leetcode/tree/master/0011-container-with-most-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Arjun240025/leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
