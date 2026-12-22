@@ -21,6 +21,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Arjun240025/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Arjun240025/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Arjun240025/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0643-maximum-average-subarray-i](https://github.com/Arjun240025/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/Arjun240025/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Hash Table
 |  |
@@ -157,4 +158,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Arjun240025/leetcode/tree/master/0042-trapping-rain-water) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Arjun240025/leetcode/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
